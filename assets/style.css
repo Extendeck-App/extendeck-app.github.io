@@ -457,3 +457,7 @@ h2 sup { font-size: 0.5em; vertical-align: super; margin-left: 2px; color: var(-
   .get-app-qr { display: none; }
   .footer-grid { grid-template-columns: 1fr 1fr; }
 }
+
+/* Minimal support site */
+.minimal-hero { padding-bottom: clamp(48px, 6vw, 80px); }
+.minimal-hero .wrap { grid-template-columns: 1fr; }

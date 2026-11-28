@@ -1,4 +1,2 @@
 User-agent: *
 Allow: /
-
-Sitemap: https://extendeck-app.github.io/sitemap.xml
