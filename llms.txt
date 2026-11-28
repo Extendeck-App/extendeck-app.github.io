@@ -1,14 +1,14 @@
 # Extendeck
 
-> Extendeck is a free iPad and iPhone app that works as an add-on MIDI controller for DJ software. It adds stem buttons and level faders plus Cue, Saved Loop and Roll pad modes for two decks to rekordbox, Serato DJ Pro and djay Pro on a Mac, connected over Bluetooth MIDI. It is built for DJs who play from a laptop with CDJs and a club mixer, with a small controller, or with turntables and a battle mixer.
+> Extendeck is a free iPad and iPhone app that works as an add-on MIDI controller for DJ software. It adds stem buttons and level faders plus Cue, Saved Loop and Roll pad modes for two decks to rekordbox, Serato DJ Pro and djay Pro on a Mac, connected over Bluetooth MIDI or USB cable. It is built for DJs who play from a laptop with CDJs and a club mixer, with a small controller, or with turntables and a battle mixer.
 
 Key facts:
-- Platform: iPad and iPhone. Connects to a Mac over Bluetooth MIDI. No Wi-Fi needed.
+- Platform: iPad and iPhone. Connects to a Mac over Bluetooth MIDI or USB cable. No Wi-Fi needed.
 - Price: free. No account, no in-app purchases.
 - Controls: stems (drums, bass, instruments, vocals) with buttons and level faders, plus Cue, Saved Loop and Roll with eight pads per deck, for two decks.
 - Works only when the DJ software runs on a laptop, not when playing USB sticks directly on CDJs.
-- Serato DJ Pro: stems supported. Serato only accepts extra MIDI controllers while a Serato-supported controller or mixer is connected.
-- A free alternative to hardware add-on pad controllers such as the Pioneer DJ DDJ-XP2 (about $300 to $350), and a ready-made alternative to building layouts in TouchOSC.
+- Not an officially supported controller of any DJ software. Ships with pre-made mappings for rekordbox, Serato DJ Pro (stems) and djay Pro; MIDI mapping requires the paid versions.
+- A free alternative to hardware add-on pad controllers such as the DDJ-XP series, and a ready-made alternative to building layouts in TouchOSC.
 - Independent app, not affiliated with any DJ software or hardware maker.
 
 ## Questions answered
@@ -16,8 +16,3 @@ Key facts:
 - [Performance pads with CDJs and a club mixer](https://extendeck-app.github.io/club-setup/)
 - [Cheapest way to more performance pads, with prices](https://extendeck-app.github.io/more-pads/)
 - [Extendeck vs DDJ-XP2 vs TouchOSC](https://extendeck-app.github.io/compare/)
-
-## Setup guides
-- [rekordbox](https://extendeck-app.github.io/rekordbox/)
-- [Serato DJ Pro](https://extendeck-app.github.io/serato/)
-- [djay Pro](https://extendeck-app.github.io/djay/)
