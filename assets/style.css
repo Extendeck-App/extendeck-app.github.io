@@ -461,3 +461,11 @@ h2 sup { font-size: 0.5em; vertical-align: super; margin-left: 2px; color: var(-
 /* Minimal support site */
 .minimal-hero { padding-bottom: clamp(48px, 6vw, 80px); }
 .minimal-hero .wrap { grid-template-columns: 1fr; }
+.media-photo { border-color: transparent; background: #0c0d0f; }
+
+/* Technical sketches in the setup rows */
+.setup { grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr) 340px; }
+.media-sketch { background: #0e1014; border-color: var(--line); }
+.media-sketch img { object-fit: contain; }
+.setup:hover .media-sketch { border-color: var(--line-2); }
+@media (max-width: 960px) { .setup .media-sketch { max-width: 420px; } }
