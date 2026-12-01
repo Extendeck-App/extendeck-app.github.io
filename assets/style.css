@@ -469,3 +469,80 @@ h2 sup { font-size: 0.5em; vertical-align: super; margin-left: 2px; color: var(-
 .media-sketch img { object-fit: contain; }
 .setup:hover .media-sketch { border-color: var(--line-2); }
 @media (max-width: 960px) { .setup .media-sketch { max-width: 420px; } }
+
+/* v6: glow follows the device group instead of a fixed point in the section */
+.hero { background: linear-gradient(180deg, var(--bg) 0%, #0c0e10 100%); }
+.hero-device::before {
+  inset: -12% -8% -6% -8%;
+  background: radial-gradient(closest-side, rgba(236, 237, 239, 0.10), transparent 75%);
+  filter: blur(40px);
+}
+
+/* v7: intro section below the hero (photo + What / How / Need / Best with) */
+.intro .section-head { margin-bottom: clamp(28px, 3vw, 44px); }
+.intro-photo { margin-bottom: clamp(40px, 5vw, 64px); }
+.facts { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0; border-top: 1px solid var(--line); }
+.fact { padding: 26px 28px 0 0; display: grid; gap: 10px; align-content: start; }
+.fact + .fact { padding-left: 28px; border-left: 1px solid var(--line); }
+.fact h3 { font-size: 15px; font-weight: 640; font-stretch: 110%; color: var(--ink-3); letter-spacing: 0; }
+.fact p, .fact li { color: var(--ink); font-size: 17px; line-height: 1.5; }
+.fact ul { margin: 0; padding-left: 18px; display: grid; gap: 6px; }
+.fact sup, .intro .footnote sup { font-size: 0.65em; }
+.intro .footnote { margin-top: 32px; }
+@media (max-width: 960px) {
+  .facts { grid-template-columns: 1fr 1fr; }
+  .fact:nth-child(3) { padding-left: 0; border-left: 0; }
+  .fact:nth-child(n+3) { padding-top: 28px; }
+}
+@media (max-width: 560px) {
+  .facts { grid-template-columns: 1fr; }
+  .fact, .fact + .fact { padding: 22px 0; border-left: 0; }
+  .fact + .fact { border-top: 1px solid var(--line); }
+}
+.note { font-size: 14px; line-height: 1.5; color: var(--ink-3); }
+
+/* v8: a clearly visible, soft light behind the device group */
+.hero-device::before {
+  inset: -22% -16% -18% -16%;
+  background:
+    radial-gradient(48% 46% at 52% 50%, rgba(236, 237, 239, 0.16), rgba(236, 237, 239, 0.06) 45%, transparent 72%),
+    radial-gradient(60% 55% at 60% 62%, rgba(196, 140, 88, 0.07), transparent 70%);
+  filter: none;
+}
+.fact h3 { font-size: 16px; color: var(--ink-2); }
+
+/* v9: wide glow centred on the device column (desktop) / below the copy (mobile) */
+.hero {
+  background:
+    radial-gradient(40% 62% at 66% 52%, rgba(236, 237, 239, 0.11), rgba(236, 237, 239, 0.035) 55%, transparent 75%),
+    radial-gradient(30% 40% at 70% 62%, rgba(196, 140, 88, 0.06), transparent 70%),
+    linear-gradient(180deg, var(--bg) 0%, #0c0e10 100%);
+}
+@media (max-width: 960px) {
+  .hero {
+    background:
+      radial-gradient(70% 30% at 50% 82%, rgba(236, 237, 239, 0.10), transparent 75%),
+      linear-gradient(180deg, var(--bg) 0%, #0c0e10 100%);
+  }
+}
+
+/* v10: glow anchored to the content grid, so it stays behind the devices at any width */
+.hero { background: linear-gradient(180deg, var(--bg) 0%, #0c0e10 100%); }
+.hero .wrap { position: relative; }
+.hero .wrap::before {
+  content: "";
+  position: absolute;
+  z-index: 0;
+  pointer-events: none;
+  left: 40%; right: -14%; top: -30%; bottom: -30%;
+  background:
+    radial-gradient(50% 50% at 50% 50%, rgba(236, 237, 239, 0.12), rgba(236, 237, 239, 0.04) 55%, transparent 75%),
+    radial-gradient(38% 36% at 58% 62%, rgba(196, 140, 88, 0.07), transparent 72%);
+}
+.hero-copy, .hero-device { position: relative; z-index: 1; }
+.hero-device::before { display: none; }
+@media (max-width: 960px) {
+  .hero .wrap::before { left: -10%; right: -10%; top: 45%; bottom: -10%; }
+}
+.media-hero-sketch { background: #0f1014; }
+.media-hero-sketch img { object-fit: cover; }
