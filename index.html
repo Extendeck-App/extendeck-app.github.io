@@ -12,7 +12,10 @@
 <meta content="Extendeck – iPad and iPhone add-on DJ controller for rekordbox, Serato and djay" property="og:title"/>
 <meta content="Turn your iPad or iPhone into an add-on DJ controller. Stems, Cue, Saved Loop and Roll for two decks, next to your club mixer or controller. Free on the App Store." property="og:description"/>
 <meta content="https://extendeck.com/" property="og:url"/>
-<meta content="https://extendeck.com/assets/img/og.png" property="og:image"/>
+<meta content="https://extendeck.com/assets/img/thumb-extendeck.jpg" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="900" property="og:image:height"/>
+<meta content="max-image-preview:large" name="robots"/>
 <meta content="summary_large_image" name="twitter:card"/>
 <meta content="#101215" name="theme-color"/>
 <link href="/favicon.ico" rel="icon" sizes="48x48"/>
@@ -25,6 +28,17 @@
 {
   "@context": "https://schema.org",
   "@graph": [
+    {
+      "@type": "WebPage",
+      "url": "https://extendeck.com/",
+      "name": "Extendeck – iPad and iPhone add-on DJ controller",
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://extendeck.com/assets/img/thumb-extendeck.jpg",
+        "width": 1200,
+        "height": 900
+      }
+    },
     {
       "@type": "WebSite",
       "name": "Extendeck",
@@ -46,7 +60,10 @@
       "applicationSubCategory": "DJ controller",
       "operatingSystem": "iPadOS, iOS",
       "url": "https://extendeck.com/",
-      "image": "https://extendeck.com/assets/img/app-icon-512.png",
+      "image": [
+        "https://extendeck.com/assets/img/thumb-extendeck.jpg",
+        "https://extendeck.com/assets/img/app-icon-512.png"
+      ],
       "downloadUrl": "https://apps.apple.com/app/extendeck-midi-dj-controller/id6811625264",
       "offers": {
         "@type": "Offer",
