@@ -546,3 +546,41 @@ h2 sup { font-size: 0.5em; vertical-align: super; margin-left: 2px; color: var(-
 }
 .media-hero-sketch { background: #0f1014; }
 .media-hero-sketch img { object-fit: cover; }
+
+/* v11: mobile fixes */
+.callout p { max-width: none; }
+.callout p + p { margin-top: 12px; }
+
+@media (max-width: 960px) {
+  .setup { grid-template-columns: 1fr; gap: 16px; }
+  .setup .media { max-width: 100%; }
+}
+
+/* Tables become stacked cards on small screens */
+@media (max-width: 640px) {
+  .table-scroll { overflow: visible; border: 0; border-radius: 0; background: none; }
+  table, table.table-compact { min-width: 0; }
+  table thead { display: none; }
+  table tbody, table tr, table th, table td { display: block; width: 100%; }
+  table tr {
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 16px 18px;
+    margin-bottom: 12px;
+    background: var(--surface);
+  }
+  table th[scope="row"], .table-compact th[scope="row"] { width: auto; padding: 0 0 10px; border: 0; font-size: 17px; }
+  table td { padding: 6px 0; border: 0; }
+  table td[data-label]::before {
+    content: attr(data-label);
+    display: block;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--ink-3);
+    margin-bottom: 2px;
+  }
+  tr.ours { border-color: var(--line-2); background: var(--surface-2); }
+  tr.ours th, tr.ours td { background: none; }
+  tr.ours th { box-shadow: none; }
+  td a { white-space: normal; }
+}
