@@ -450,7 +450,7 @@ td a { white-space: nowrap; }
 tr.more th, tr.more td { color: var(--ink-3); }
 h2 sup { font-size: 0.5em; vertical-align: super; margin-left: 2px; color: var(--ink-2); }
 .footnote { margin-top: 16px; max-width: 80ch; }
-.footnote sup { margin-right: 4px; }
+.footnote sup { margin-right: 0; }
 
 @media (max-width: 960px) {
   .get-app { grid-template-columns: auto; padding: 0; border: 0; background: none; }
@@ -584,3 +584,4 @@ h2 sup { font-size: 0.5em; vertical-align: super; margin-left: 2px; color: var(-
   tr.ours th { box-shadow: none; }
   td a { white-space: normal; }
 }
+.note sup { margin-right: 0; }
