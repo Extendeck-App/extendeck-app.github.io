@@ -585,3 +585,25 @@ h2 sup { font-size: 0.5em; vertical-align: super; margin-left: 2px; color: var(-
   td a { white-space: normal; }
 }
 .note sup { margin-right: 0; }
+
+/* AI disclosure label on generated photos */
+.media { position: relative; }
+.ai-label {
+  position: absolute;
+  left: 12px;
+  bottom: 10px;
+  z-index: 2;
+  padding: 5px 8px;
+  border-radius: 6px;
+  background: rgba(0, 0, 0, 0.5);
+  -webkit-backdrop-filter: blur(4px);
+  backdrop-filter: blur(4px);
+  color: rgba(255, 255, 255, 0.88);
+  font-size: 11px;
+  line-height: 1;
+  letter-spacing: 0.02em;
+  pointer-events: none;
+}
+@media (max-width: 640px) {
+  .ai-label { left: 8px; bottom: 8px; padding: 4px 6px; font-size: 10.5px; }
+}
